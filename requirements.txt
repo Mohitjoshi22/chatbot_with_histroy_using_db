@@ -1,0 +1,54 @@
+# Core FastAPI
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+
+# MongoDB
+pymongo
+motor
+
+# PDF Processing
+pypdf
+
+# LangChain Core
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+
+# Embeddings & Models
+langchain-huggingface
+sentence-transformers
+transformers
+torch
+
+# LLM
+langchain-groq
+groq
+
+# Vector Store
+faiss-cpu
+
+# Cloud Storage
+cloudinary
+
+# Pydantic
+pydantic
+pydantic-settings
+
+# Authentication
+bcrypt
+python-jose
+passlib
+cryptography
+
+# HTTP Client
+httpx
+
+# Additional Dependencies
+certifi
+charset-normalizer
+idna
+requests
+urllib3
